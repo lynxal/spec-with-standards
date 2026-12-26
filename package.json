@@ -1,0 +1,22 @@
+{
+  "name": "@lynxal/spec-with-standards",
+  "version": "0.1.0",
+  "description": "Spec-driven development skills and a shared standards catalog for OpenCode.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./opencode.js"
+  },
+  "files": [
+    "opencode.js",
+    ".claude/skills/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lynxal/spec-with-standards.git"
+  },
+  "dependencies": {
+    "@opencode/plugin": "~2.6.1",
+    "yaml": "^2.9.1"
+  }
+}

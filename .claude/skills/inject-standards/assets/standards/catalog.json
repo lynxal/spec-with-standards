@@ -1,0 +1,849 @@
+{
+  "profiles": {
+    "accessibility": {
+      "description": "Inclusive operation of interactive controls across stacks",
+      "standards": [
+        "accessibility/keyboard-and-focus"
+      ]
+    },
+    "default": {
+      "description": "Agent OS starter stack choices for React, Tailwind, Express, and PostgreSQL",
+      "standards": [
+        "default/global/tech-stack"
+      ]
+    },
+    "esp_idf": {
+      "description": "ESP-IDF firmware, FreeRTOS, LVGL, display drivers, and device configuration",
+      "standards": [
+        "esp_idf/build/esp-idf-setup",
+        "esp_idf/esp32/authentication",
+        "esp_idf/esp32/device-provisioning",
+        "esp_idf/esp32/freertos-tasks",
+        "esp_idf/esp32/ota-update",
+        "esp_idf/esp32/persistent-storage",
+        "esp_idf/esp32/project-structure",
+        "esp_idf/esp32/rest-api-design",
+        "esp_idf/esp32/web-interface",
+        "esp_idf/lcd/backlight-pwm",
+        "esp_idf/lcd/display-resolution",
+        "esp_idf/lcd/spi-configuration",
+        "esp_idf/lcd/st7789-init",
+        "esp_idf/lvgl/display-buffers",
+        "esp_idf/lvgl/display-offset",
+        "esp_idf/lvgl/esp-lvgl-port",
+        "esp_idf/lvgl/screen-rotation",
+        "esp_idf/lvgl/tick-timer",
+        "esp_idf/ui/display-size",
+        "esp_idf/ui/grid-layout",
+        "esp_idf/ui/styles",
+        "esp_idf/ui/timer-updates"
+      ]
+    },
+    "go": {
+      "description": "Go conventions for APIs, concurrency, database access, testing, and tooling",
+      "standards": [
+        "go/api/grpc-protobuf",
+        "go/api/http-services",
+        "go/api/package-api",
+        "go/api/websocket",
+        "go/concurrency/context",
+        "go/concurrency/goroutine-lifecycle",
+        "go/concurrency/synchronization",
+        "go/config/configuration",
+        "go/conventions/code-style",
+        "go/conventions/doc-comments",
+        "go/conventions/interfaces",
+        "go/conventions/naming",
+        "go/database/migrations",
+        "go/database/sql-access",
+        "go/database/transactions",
+        "go/errors/error-handling",
+        "go/observability/logging",
+        "go/observability/metrics-and-tracing",
+        "go/performance/profiling-and-optimization",
+        "go/security/crypto-and-secrets",
+        "go/security/go-supply-chain",
+        "go/security/secure-coding",
+        "go/structure/go-project-layout",
+        "go/structure/packages",
+        "go/testing/fuzz-and-benchmarks",
+        "go/testing/go-e2e-tests",
+        "go/testing/go-unit-tests",
+        "go/testing/integration-tests",
+        "go/tooling/go-dependencies",
+        "go/tooling/lint-and-ci",
+        "postgres/postgres/data-types",
+        "postgres/postgres/indexing-and-performance",
+        "postgres/postgres/migrations-and-locking",
+        "postgres/postgres/operations",
+        "postgres/postgres/queries",
+        "postgres/postgres/schema-design",
+        "postgres/postgres/security",
+        "postgres/postgres/transactions-and-concurrency",
+        "security/security/auth-and-sessions",
+        "security/security/deployment-hardening",
+        "security/security/security-process"
+      ]
+    },
+    "kmm_multiplatform": {
+      "description": "Kotlin Multiplatform mobile architecture, coroutines, storage, platform boundaries, and tests",
+      "standards": [
+        "kmm_multiplatform/analytics/event-contracts",
+        "kmm_multiplatform/architecture/layer-boundaries",
+        "kmm_multiplatform/bluetooth/binary-messages",
+        "kmm_multiplatform/bluetooth/device-lifecycle",
+        "kmm_multiplatform/builds/source-sets",
+        "kmm_multiplatform/builds/variants-and-versions",
+        "kmm_multiplatform/cloud/http-contracts",
+        "kmm_multiplatform/cloud/realtime-state",
+        "kmm_multiplatform/coroutines/flow-and-lifecycle",
+        "kmm_multiplatform/persistence/storage-and-migrations",
+        "kmm_multiplatform/platform/permissions",
+        "kmm_multiplatform/security/session-lifecycle",
+        "kmm_multiplatform/testing/shared-and-platform-tests",
+        "kmm_multiplatform/ui/state-and-navigation"
+      ]
+    },
+    "postgres": {
+      "description": "PostgreSQL schemas, queries, migrations, tenancy, and operations",
+      "standards": [
+        "postgres/postgres/data-types",
+        "postgres/postgres/indexing-and-performance",
+        "postgres/postgres/migrations-and-locking",
+        "postgres/postgres/operations",
+        "postgres/postgres/queries",
+        "postgres/postgres/schema-design",
+        "postgres/postgres/security",
+        "postgres/postgres/transactions-and-concurrency",
+        "security/security/auth-and-sessions",
+        "security/security/deployment-hardening",
+        "security/security/security-process"
+      ]
+    },
+    "rust": {
+      "description": "Rust conventions for APIs, ownership, async, database access, testing, and tooling",
+      "standards": [
+        "postgres/postgres/data-types",
+        "postgres/postgres/indexing-and-performance",
+        "postgres/postgres/migrations-and-locking",
+        "postgres/postgres/operations",
+        "postgres/postgres/queries",
+        "postgres/postgres/schema-design",
+        "postgres/postgres/security",
+        "postgres/postgres/transactions-and-concurrency",
+        "rust/api/grpc-protobuf",
+        "rust/api/http-services",
+        "rust/api/library-api",
+        "rust/api/websocket",
+        "rust/concurrency/async-runtime",
+        "rust/concurrency/task-lifecycle",
+        "rust/concurrency/threads-and-sync",
+        "rust/config/configuration",
+        "rust/conventions/code-style",
+        "rust/conventions/doc-comments",
+        "rust/conventions/naming",
+        "rust/conventions/traits-and-generics",
+        "rust/database/migrations",
+        "rust/database/sql-access",
+        "rust/database/transactions",
+        "rust/errors/error-handling",
+        "rust/observability/logging-and-tracing",
+        "rust/observability/metrics",
+        "rust/performance/profiling-and-optimization",
+        "rust/project-checks",
+        "rust/security/crypto-and-secrets",
+        "rust/security/rust-supply-chain",
+        "rust/security/secure-coding",
+        "rust/structure/modules",
+        "rust/structure/rust-project-layout",
+        "rust/testing/fuzz-property-bench",
+        "rust/testing/integration-tests",
+        "rust/testing/rust-e2e-tests",
+        "rust/testing/rust-unit-tests",
+        "rust/tooling/dependencies-and-features",
+        "rust/tooling/lint-and-ci",
+        "rust/unsafe/unsafe-code",
+        "security/security/auth-and-sessions",
+        "security/security/deployment-hardening",
+        "security/security/security-process"
+      ]
+    },
+    "security": {
+      "description": "Cross-stack authentication, session handling, deployment hardening, and security review",
+      "standards": [
+        "security/security/auth-and-sessions",
+        "security/security/deployment-hardening",
+        "security/security/security-process"
+      ]
+    },
+    "svelte": {
+      "description": "Svelte and SvelteKit components, runes, state, configuration, and testing",
+      "standards": [
+        "svelte/components/components",
+        "svelte/config/sveltekit-env",
+        "svelte/kit/forms-and-actions",
+        "svelte/kit/hooks-and-auth",
+        "svelte/kit/routing-and-load",
+        "svelte/native-controls",
+        "svelte/performance/sveltekit-performance",
+        "svelte/runes/reactivity",
+        "svelte/security/sveltekit-security",
+        "svelte/state/shared-state",
+        "svelte/structure/project-layout",
+        "svelte/testing/component-tests",
+        "svelte/tooling/svelte-lint-and-check",
+        "web/accessibility/accessibility",
+        "web/api/http-client",
+        "web/config/environment",
+        "web/conventions/typescript",
+        "web/performance/web-performance",
+        "web/security/browser-security",
+        "web/security/supply-chain",
+        "web/testing/e2e-tests",
+        "web/testing/unit-tests",
+        "web/tooling/dependencies",
+        "web/tooling/lint-format-ci"
+      ]
+    },
+    "ui": {
+      "description": "Behavior shared by interactive interfaces across stacks",
+      "standards": [
+        "ui/feedback",
+        "accessibility/keyboard-and-focus"
+      ]
+    },
+    "vue": {
+      "description": "Vue components, reactivity, routing, state, and testing",
+      "standards": [
+        "vue/components/components",
+        "vue/components/templates",
+        "vue/performance/vue-performance",
+        "vue/reactivity/composables",
+        "vue/reactivity/reactivity",
+        "vue/routing/vue-router",
+        "vue/security/vue-security",
+        "vue/state/pinia",
+        "vue/structure/project-layout",
+        "vue/testing/component-tests",
+        "vue/tooling/vue-lint-and-types",
+        "web/accessibility/accessibility",
+        "web/api/http-client",
+        "web/config/environment",
+        "web/conventions/typescript",
+        "web/performance/web-performance",
+        "web/security/browser-security",
+        "web/security/supply-chain",
+        "web/testing/e2e-tests",
+        "web/testing/unit-tests",
+        "web/tooling/dependencies",
+        "web/tooling/lint-format-ci"
+      ]
+    },
+    "web": {
+      "description": "Shared web and TypeScript conventions, accessibility, browser security, and testing",
+      "standards": [
+        "web/accessibility/accessibility",
+        "web/api/http-client",
+        "web/config/environment",
+        "web/conventions/typescript",
+        "web/performance/web-performance",
+        "web/security/browser-security",
+        "web/security/supply-chain",
+        "web/testing/e2e-tests",
+        "web/testing/unit-tests",
+        "web/tooling/dependencies",
+        "web/tooling/lint-format-ci"
+      ]
+    }
+  },
+  "standards": {
+    "accessibility/keyboard-and-focus": {
+      "description": "Interactive controls and dialogs: keyboard operation, tab order, and visible focus",
+      "file": "accessibility/keyboard-and-focus.md"
+    },
+    "default/global/tech-stack": {
+      "description": "Tech Stack",
+      "file": "default/global/tech-stack.md"
+    },
+    "esp_idf/build/esp-idf-setup": {
+      "description": "ESP-IDF Build Setup",
+      "file": "esp_idf/build/esp-idf-setup.md"
+    },
+    "esp_idf/esp32/authentication": {
+      "description": "ESP32 Authentication",
+      "file": "esp_idf/esp32/authentication.md"
+    },
+    "esp_idf/esp32/device-provisioning": {
+      "description": "ESP32 Device Provisioning",
+      "file": "esp_idf/esp32/device-provisioning.md"
+    },
+    "esp_idf/esp32/freertos-tasks": {
+      "description": "ESP32 FreeRTOS Tasks",
+      "file": "esp_idf/esp32/freertos-tasks.md"
+    },
+    "esp_idf/esp32/ota-update": {
+      "description": "ESP32 OTA Update",
+      "file": "esp_idf/esp32/ota-update.md"
+    },
+    "esp_idf/esp32/persistent-storage": {
+      "description": "ESP32 Persistent Storage (NVS)",
+      "file": "esp_idf/esp32/persistent-storage.md"
+    },
+    "esp_idf/esp32/project-structure": {
+      "description": "ESP32 Project Structure",
+      "file": "esp_idf/esp32/project-structure.md"
+    },
+    "esp_idf/esp32/rest-api-design": {
+      "description": "ESP32 REST API Design",
+      "file": "esp_idf/esp32/rest-api-design.md"
+    },
+    "esp_idf/esp32/web-interface": {
+      "description": "ESP32 Web Interface",
+      "file": "esp_idf/esp32/web-interface.md"
+    },
+    "esp_idf/lcd/backlight-pwm": {
+      "description": "Backlight PWM Control",
+      "file": "esp_idf/lcd/backlight-pwm.md"
+    },
+    "esp_idf/lcd/display-resolution": {
+      "description": "Display Resolution",
+      "file": "esp_idf/lcd/display-resolution.md"
+    },
+    "esp_idf/lcd/spi-configuration": {
+      "description": "SPI Configuration",
+      "file": "esp_idf/lcd/spi-configuration.md"
+    },
+    "esp_idf/lcd/st7789-init": {
+      "description": "ST7789 Initialization",
+      "file": "esp_idf/lcd/st7789-init.md"
+    },
+    "esp_idf/lvgl/display-buffers": {
+      "description": "Display Buffers",
+      "file": "esp_idf/lvgl/display-buffers.md"
+    },
+    "esp_idf/lvgl/display-offset": {
+      "description": "Display Offset",
+      "file": "esp_idf/lvgl/display-offset.md"
+    },
+    "esp_idf/lvgl/esp-lvgl-port": {
+      "description": "esp_lvgl_port Integration",
+      "file": "esp_idf/lvgl/esp-lvgl-port.md"
+    },
+    "esp_idf/lvgl/screen-rotation": {
+      "description": "Screen Rotation",
+      "file": "esp_idf/lvgl/screen-rotation.md"
+    },
+    "esp_idf/lvgl/tick-timer": {
+      "description": "Tick Timer",
+      "file": "esp_idf/lvgl/tick-timer.md"
+    },
+    "esp_idf/ui/display-size": {
+      "description": "Display Size Adaptation",
+      "file": "esp_idf/ui/display-size.md"
+    },
+    "esp_idf/ui/grid-layout": {
+      "description": "Grid Layout",
+      "file": "esp_idf/ui/grid-layout.md"
+    },
+    "esp_idf/ui/styles": {
+      "description": "UI Styles",
+      "file": "esp_idf/ui/styles.md"
+    },
+    "esp_idf/ui/timer-updates": {
+      "description": "Timer-Based UI Updates",
+      "file": "esp_idf/ui/timer-updates.md"
+    },
+    "go/api/grpc-protobuf": {
+      "description": "Protobuf schema style, field-number compatibility, buf checks, gRPC status codes and deadlines.",
+      "file": "go/api/grpc-protobuf.md"
+    },
+    "go/api/http-services": {
+      "description": "net/http server and client timeouts, AIP resource design, RFC 9457 errors, versioning, CSRF and CORS.",
+      "file": "go/api/http-services.md"
+    },
+    "go/api/package-api": {
+      "description": "Designing exported Go APIs, config structs, ownership docs, and backward compatibility rules.",
+      "file": "go/api/package-api.md"
+    },
+    "go/api/websocket": {
+      "description": "coder/websocket handshake auth and Origin, read limits, one reader, write timeouts, shutdown, close codes.",
+      "file": "go/api/websocket.md"
+    },
+    "go/concurrency/context": {
+      "description": "Context as first parameter, cancel discipline, shutdown via NotifyContext, safe context value keys.",
+      "file": "go/concurrency/context.md"
+    },
+    "go/concurrency/goroutine-lifecycle": {
+      "description": "Goroutine ownership, errgroup and WaitGroup.Go, bounded fan-out, panic policy, leak detection.",
+      "file": "go/concurrency/goroutine-lifecycle.md"
+    },
+    "go/concurrency/synchronization": {
+      "description": "Mutex vs channel choice, mutex layout, channel sizing and closing, atomics, race detector in CI.",
+      "file": "go/concurrency/synchronization.md"
+    },
+    "go/config/configuration": {
+      "description": "Typed config loaded once in main, precedence, strict decoding, fail-fast validation, secret handling.",
+      "file": "go/config/configuration.md"
+    },
+    "go/conventions/code-style": {
+      "description": "gofmt/goimports, early returns, zero values, any, generics use, function parameters and comments.",
+      "file": "go/conventions/code-style.md"
+    },
+    "go/conventions/doc-comments": {
+      "description": "Doc comment format, documenting concurrency, ownership and errors, deprecation and examples.",
+      "file": "go/conventions/doc-comments.md"
+    },
+    "go/conventions/interfaces": {
+      "description": "Consumer-defined small interfaces, constructor injection, manual wiring, compile-time assertions.",
+      "file": "go/conventions/interfaces.md"
+    },
+    "go/conventions/naming": {
+      "description": "MixedCaps, initialisms, package and receiver names, getters, enums, error and test naming.",
+      "file": "go/conventions/naming.md"
+    },
+    "go/database/migrations": {
+      "description": "Versioned embedded SQL migrations, forward-only, expand/contract changes, running migrations safely.",
+      "file": "go/database/migrations.md"
+    },
+    "go/database/sql-access": {
+      "description": "Connection pool setup, context queries, placeholders only, rows handling, store packages and errors.",
+      "file": "go/database/sql-access.md"
+    },
+    "go/database/transactions": {
+      "description": "BeginTx/Rollback/Commit helper, short transactions, isolation and retries, optimistic locking, outbox.",
+      "file": "go/database/transactions.md"
+    },
+    "go/errors/error-handling": {
+      "description": "Wrapping with %w, errors.Is/As, sentinel vs typed errors, handle-once rule, Close errors, panic policy.",
+      "file": "go/errors/error-handling.md"
+    },
+    "go/observability/logging": {
+      "description": "log/slog setup, message and attribute conventions, levels, redaction with LogValuer, audit events.",
+      "file": "go/observability/logging.md"
+    },
+    "go/observability/metrics-and-tracing": {
+      "description": "OpenTelemetry or Prometheus, RED metrics, label cardinality, trace context, safe pprof exposure.",
+      "file": "go/observability/metrics-and-tracing.md"
+    },
+    "go/performance/profiling-and-optimization": {
+      "description": "Measure first with pprof/benchstat, PGO, allocation wins, sync.Pool rules, GOMAXPROCS and GOMEMLIMIT.",
+      "file": "go/performance/profiling-and-optimization.md"
+    },
+    "go/security/crypto-and-secrets": {
+      "description": "crypto/rand, approved algorithms, password hashing, TLS settings, token validation, secret storage.",
+      "file": "go/security/crypto-and-secrets.md"
+    },
+    "go/security/go-supply-chain": {
+      "description": "govulncheck, go.sum and checksum DB, vetting dependencies, tool directive, reproducible signed builds.",
+      "file": "go/security/go-supply-chain.md"
+    },
+    "go/security/secure-coding": {
+      "description": "Input limits, injection prevention, os.Root paths, SSRF, object-level authz, safe logging and files.",
+      "file": "go/security/secure-coding.md"
+    },
+    "go/structure/go-project-layout": {
+      "description": "Official module layout, cmd/internal/pkg usage, root directories, main/run pattern.",
+      "file": "go/structure/go-project-layout.md"
+    },
+    "go/structure/packages": {
+      "description": "Capability-based packages, inward dependencies, small exported surface, no mutable package state.",
+      "file": "go/structure/packages.md"
+    },
+    "go/testing/fuzz-and-benchmarks": {
+      "description": "Fuzz targets for untrusted input, crash corpus, b.Loop benchmarks and benchstat comparisons.",
+      "file": "go/testing/fuzz-and-benchmarks.md"
+    },
+    "go/testing/go-e2e-tests": {
+      "description": "Black-box tests of built binaries, process lifecycle, readiness polling, artifacts, testscript.",
+      "file": "go/testing/go-e2e-tests.md"
+    },
+    "go/testing/go-unit-tests": {
+      "description": "Table-driven tests, go-cmp diffs, failure message format, fakes over mocks, synctest, race in CI.",
+      "file": "go/testing/go-unit-tests.md"
+    },
+    "go/testing/integration-tests": {
+      "description": "Build-tagged tests against real dependencies in containers, isolation, deadlines, coverage.",
+      "file": "go/testing/integration-tests.md"
+    },
+    "go/tooling/go-dependencies": {
+      "description": "go and toolchain lines, tidy checks, tool directive, update cadence, replace/go.work/vendoring rules.",
+      "file": "go/tooling/go-dependencies.md"
+    },
+    "go/tooling/lint-and-ci": {
+      "description": "Required CI steps in order, golangci-lint v2 baseline config, nolint rules, standard Makefile targets.",
+      "file": "go/tooling/lint-and-ci.md"
+    },
+    "kmm_multiplatform/analytics/event-contracts": {
+      "description": "Stable analytics events, screen lifecycle, and data minimization",
+      "file": "kmm_multiplatform/analytics/event-contracts.md"
+    },
+    "kmm_multiplatform/architecture/layer-boundaries": {
+      "description": "Presentation, use cases, repositories, adapters, and dependency direction",
+      "file": "kmm_multiplatform/architecture/layer-boundaries.md"
+    },
+    "kmm_multiplatform/bluetooth/binary-messages": {
+      "description": "Bounds-checked binary decoding, byte ordering, ownership, and protocol tests",
+      "file": "kmm_multiplatform/bluetooth/binary-messages.md"
+    },
+    "kmm_multiplatform/bluetooth/device-lifecycle": {
+      "description": "Bluetooth scanning, communication limits, provisioning, and cleanup",
+      "file": "kmm_multiplatform/bluetooth/device-lifecycle.md"
+    },
+    "kmm_multiplatform/builds/source-sets": {
+      "description": "commonMain, platform source sets, expect/actual, and platform adapters",
+      "file": "kmm_multiplatform/builds/source-sets.md"
+    },
+    "kmm_multiplatform/builds/variants-and-versions": {
+      "description": "Build variants, typed configuration, target checks, and release versions",
+      "file": "kmm_multiplatform/builds/variants-and-versions.md"
+    },
+    "kmm_multiplatform/cloud/http-contracts": {
+      "description": "HTTP DTOs, wire serialization, typed errors, and response tests",
+      "file": "kmm_multiplatform/cloud/http-contracts.md"
+    },
+    "kmm_multiplatform/cloud/realtime-state": {
+      "description": "Connection ownership, reconnection, subscriptions, and stale state",
+      "file": "kmm_multiplatform/cloud/realtime-state.md"
+    },
+    "kmm_multiplatform/coroutines/flow-and-lifecycle": {
+      "description": "Suspend versus Flow, state and events, scope ownership, retries, and cancellation",
+      "file": "kmm_multiplatform/coroutines/flow-and-lifecycle.md"
+    },
+    "kmm_multiplatform/persistence/storage-and-migrations": {
+      "description": "Storage boundaries, schema upgrades, transactions, and reactive queries",
+      "file": "kmm_multiplatform/persistence/storage-and-migrations.md"
+    },
+    "kmm_multiplatform/platform/permissions": {
+      "description": "Platform permission setup, prompt ownership, denial, and revocation",
+      "file": "kmm_multiplatform/platform/permissions.md"
+    },
+    "kmm_multiplatform/security/session-lifecycle": {
+      "description": "Authenticated clients, token refresh, protected storage, and sign-out cleanup",
+      "file": "kmm_multiplatform/security/session-lifecycle.md"
+    },
+    "kmm_multiplatform/testing/shared-and-platform-tests": {
+      "description": "commonTest, target-specific tests, deterministic coroutines, and test data",
+      "file": "kmm_multiplatform/testing/shared-and-platform-tests.md"
+    },
+    "kmm_multiplatform/ui/state-and-navigation": {
+      "description": "Immutable UI state, actions, transient effects, routes, and duplicate navigation",
+      "file": "kmm_multiplatform/ui/state-and-navigation.md"
+    },
+    "postgres/postgres/data-types": {
+      "description": "timestamptz, text over varchar/char, numeric not money, identity not serial, jsonb, inet, ranges, enums.",
+      "file": "postgres/postgres/data-types.md"
+    },
+    "postgres/postgres/indexing-and-performance": {
+      "description": "Index for measured queries, FK indexes, index types, EXPLAIN ANALYZE, pg_stat_statements, autovacuum.",
+      "file": "postgres/postgres/indexing-and-performance.md"
+    },
+    "postgres/postgres/migrations-and-locking": {
+      "description": "lock_timeout in migrations, NOT VALID then VALIDATE, CONCURRENTLY indexes, expand/contract, safe column adds.",
+      "file": "postgres/postgres/migrations-and-locking.md"
+    },
+    "postgres/postgres/operations": {
+      "description": "Connection budgets and PgBouncer, supported versions and upgrades, PITR backups with tested restores, monitoring.",
+      "file": "postgres/postgres/operations.md"
+    },
+    "postgres/postgres/queries": {
+      "description": "Bind parameters, explicit columns, NOT EXISTS over NOT IN, half-open time ranges, ON CONFLICT, keyset paging.",
+      "file": "postgres/postgres/queries.md"
+    },
+    "postgres/postgres/schema-design": {
+      "description": "snake_case naming, identity or uuidv7 keys, NOT NULL/FK/CHECK constraints, FK indexes, jsonb limits, no rules.",
+      "file": "postgres/postgres/schema-design.md"
+    },
+    "postgres/postgres/security": {
+      "description": "Owner/migrator/app roles, default privileges, secure search_path, SCRAM, verify-full TLS, RLS, logging.",
+      "file": "postgres/postgres/security.md"
+    },
+    "postgres/postgres/transactions-and-concurrency": {
+      "description": "Isolation choices, 40001/40P01 retries, lock ordering, SKIP LOCKED queues, advisory locks, per-role timeouts.",
+      "file": "postgres/postgres/transactions-and-concurrency.md"
+    },
+    "rust/api/grpc-protobuf": {
+      "description": "tonic/prost services, protobuf schema style, field compatibility, buf checks, status codes, deadlines.",
+      "file": "rust/api/grpc-protobuf.md"
+    },
+    "rust/api/http-services": {
+      "description": "axum servers with timeouts, body limits, graceful shutdown, RFC 9457 errors, CORS and CSRF; reqwest client timeouts.",
+      "file": "rust/api/http-services.md"
+    },
+    "rust/api/library-api": {
+      "description": "Small public surface, validated constructors, SemVer rules, non_exhaustive, sealed traits, semver-checks.",
+      "file": "rust/api/library-api.md"
+    },
+    "rust/api/websocket": {
+      "description": "tungstenite/axum WebSockets, manual Origin check, lowered size limits, one reader/writer, close codes.",
+      "file": "rust/api/websocket.md"
+    },
+    "rust/concurrency/async-runtime": {
+      "description": "One Tokio runtime in main, never block it, std vs tokio Mutex, cancel safety, timeouts, bounded channels.",
+      "file": "rust/concurrency/async-runtime.md"
+    },
+    "rust/concurrency/task-lifecycle": {
+      "description": "No fire-and-forget spawns, JoinSet, CancellationToken and TaskTracker shutdown, signals, task panics.",
+      "file": "rust/concurrency/task-lifecycle.md"
+    },
+    "rust/concurrency/threads-and-sync": {
+      "description": "Send/Sync, scoped threads, lock discipline and poisoning, channels, atomics, Rc/Arc cycles, loom.",
+      "file": "rust/concurrency/threads-and-sync.md"
+    },
+    "rust/config/configuration": {
+      "description": "Typed config loaded once in main, clap with env, deny_unknown_fields, fail-fast validation, secrets.",
+      "file": "rust/config/configuration.md"
+    },
+    "rust/conventions/code-style": {
+      "description": "rustfmt and clippy, early returns, borrowed parameters, no lossy casts, enums over bools, expect over allow.",
+      "file": "rust/conventions/code-style.md"
+    },
+    "rust/conventions/doc-comments": {
+      "description": "Doc comments on public items, Errors/Panics/Safety/Examples sections, doc tests, intra-doc links.",
+      "file": "rust/conventions/doc-comments.md"
+    },
+    "rust/conventions/naming": {
+      "description": "API Guidelines casing, acronyms, as_/to_/into_ conversions, getters, iterators, error type names.",
+      "file": "rust/conventions/naming.md"
+    },
+    "rust/conventions/traits-and-generics": {
+      "description": "Common trait impls, Send/Sync checks, conversion traits, newtypes, generics vs dyn, sealed traits.",
+      "file": "rust/conventions/traits-and-generics.md"
+    },
+    "rust/database/migrations": {
+      "description": "Embedded sqlx migrations, never edit applied ones, forward-only expand/contract, safe deployment.",
+      "file": "rust/database/migrations.md"
+    },
+    "rust/database/sql-access": {
+      "description": "One configured pool, compile-checked sqlx queries, bind parameters only, store modules, error mapping.",
+      "file": "rust/database/sql-access.md"
+    },
+    "rust/database/transactions": {
+      "description": "begin/commit with rollback on drop, short transactions, isolation and retries, locking, outbox.",
+      "file": "rust/database/transactions.md"
+    },
+    "rust/errors/error-handling": {
+      "description": "Result vs panic, no unwrap outside tests, thiserror library errors, anyhow context in binaries.",
+      "file": "rust/errors/error-handling.md"
+    },
+    "rust/observability/logging-and-tracing": {
+      "description": "tracing in libraries, one subscriber in main, structured fields, levels, instrument skip_all, redaction.",
+      "file": "rust/observability/logging-and-tracing.md"
+    },
+    "rust/observability/metrics": {
+      "description": "OpenTelemetry or Prometheus, RED/USE metrics, low-cardinality labels, trace propagation, internal port.",
+      "file": "rust/observability/metrics.md"
+    },
+    "rust/performance/profiling-and-optimization": {
+      "description": "Measure release builds, profilers and criterion, release profile tuning, allocation wins, hashing.",
+      "file": "rust/performance/profiling-and-optimization.md"
+    },
+    "rust/project-checks": {
+      "description": "Rust source changes: workspace-aware formatting, build, and tests",
+      "file": "rust/project-checks.md"
+    },
+    "rust/security/crypto-and-secrets": {
+      "description": "Vetted crypto crates, OS randomness, Argon2id, rustls without verification bypass, secrecy for secrets.",
+      "file": "rust/security/crypto-and-secrets.md"
+    },
+    "rust/security/rust-supply-chain": {
+      "description": "Stable pinned toolchain, committed Cargo.lock, --locked builds, cargo deny, vetting, auditable binaries.",
+      "file": "rust/security/rust-supply-chain.md"
+    },
+    "rust/security/secure-coding": {
+      "description": "Overflow-safe arithmetic, checked indexing, input limits, injection, path handling, SSRF, constant-time compares.",
+      "file": "rust/security/secure-coding.md"
+    },
+    "rust/structure/modules": {
+      "description": "Private by default, capability-named modules, foo.rs module files, re-exports, no globals or globs.",
+      "file": "rust/structure/modules.md"
+    },
+    "rust/structure/rust-project-layout": {
+      "description": "Cargo package layout, workspaces with shared settings, resolver 3, thin main with lib.rs logic.",
+      "file": "rust/structure/rust-project-layout.md"
+    },
+    "rust/testing/fuzz-property-bench": {
+      "description": "cargo-fuzz for untrusted parsers, proptest invariants and regressions, criterion benchmarks.",
+      "file": "rust/testing/fuzz-property-bench.md"
+    },
+    "rust/testing/integration-tests": {
+      "description": "tests/ directory, tests/common helpers, testcontainers, ignored docker tests, isolation, timeouts.",
+      "file": "rust/testing/integration-tests.md"
+    },
+    "rust/testing/rust-e2e-tests": {
+      "description": "Ignored e2e tests driving binaries via CARGO_BIN_EXE, process guards, readiness polling, temp dirs.",
+      "file": "rust/testing/rust-e2e-tests.md"
+    },
+    "rust/testing/rust-unit-tests": {
+      "description": "In-file test modules, Result-returning tests, table cases, fakes, paused-time tokio tests, nextest.",
+      "file": "rust/testing/rust-unit-tests.md"
+    },
+    "rust/tooling/dependencies-and-features": {
+      "description": "rust-version and MSRV-aware resolver, workspace dependencies, update cadence, additive features.",
+      "file": "rust/tooling/dependencies-and-features.md"
+    },
+    "rust/tooling/lint-and-ci": {
+      "description": "Required CI steps in order, workspace lint baseline, clippy.toml, expect with reason, local targets.",
+      "file": "rust/tooling/lint-and-ci.md"
+    },
+    "rust/unsafe/unsafe-code": {
+      "description": "When unsafe is allowed, encapsulation, SAFETY comments, edition 2024 unsafe rules, FFI, Miri.",
+      "file": "rust/unsafe/unsafe-code.md"
+    },
+    "security/security/auth-and-sessions": {
+      "description": "NIST 800-63B-4 password rules, login throttling, MFA, session IDs and cookies, timeouts, logout, password reset.",
+      "file": "security/security/auth-and-sessions.md"
+    },
+    "security/security/deployment-hardening": {
+      "description": "Least-privilege systemd units with credentials and systemd-analyze checks, non-root containers, Kubernetes restricted pods.",
+      "file": "security/security/deployment-hardening.md"
+    },
+    "security/security/security-process": {
+      "description": "Choosing an ASVS 5.0 level, when and how to threat model, security review, SECURITY.md, security.txt, vulnerability handling.",
+      "file": "security/security/security-process.md"
+    },
+    "svelte/components/components": {
+      "description": "Typed $props, callback props and on* events, snippets, keyed each, scoped styles, createContext.",
+      "file": "svelte/components/components.md"
+    },
+    "svelte/config/sveltekit-env": {
+      "description": "SvelteKit 3 env via defineEnvVars with schemas, $app/env/private vs public, static vs dynamic vars.",
+      "file": "svelte/config/sveltekit-env.md"
+    },
+    "svelte/kit/forms-and-actions": {
+      "description": "Form actions with progressive enhancement, server-side schema validation, fail(), auth in every action.",
+      "file": "svelte/kit/forms-and-actions.md"
+    },
+    "svelte/kit/hooks-and-auth": {
+      "description": "handle hook sets locals.user, server sessions, cookie defaults, per-request authorization, handleError.",
+      "file": "svelte/kit/hooks-and-auth.md"
+    },
+    "svelte/kit/routing-and-load": {
+      "description": "Route files, server vs universal load, no side effects, event fetch, error()/redirect(), SvelteKit 3 APIs.",
+      "file": "svelte/kit/routing-and-load.md"
+    },
+    "svelte/native-controls": {
+      "description": "Svelte UI changes: semantic HTML and behavior from native controls",
+      "file": "svelte/native-controls.md"
+    },
+    "svelte/performance/sveltekit-performance": {
+      "description": "Keep preloading defaults, parallel and streamed load, prerender vs SSR, enhanced-img, $state.raw.",
+      "file": "svelte/performance/sveltekit-performance.md"
+    },
+    "svelte/runes/reactivity": {
+      "description": "$state only for reactive values, $state.raw, $derived over $effect, effects as escape hatch, no legacy syntax.",
+      "file": "svelte/runes/reactivity.md"
+    },
+    "svelte/security/sveltekit-security": {
+      "description": "CSRF trustedOrigins, CSP option with nonces, private env and server-only modules, {@html}, external redirects.",
+      "file": "svelte/security/sveltekit-security.md"
+    },
+    "svelte/state/shared-state": {
+      "description": "No shared server state, no side effects in load, context, .svelte.ts classes, $app/state, URL state.",
+      "file": "svelte/state/shared-state.md"
+    },
+    "svelte/structure/project-layout": {
+      "description": "sv create scaffold, config in the sveltekit() Vite plugin,",
+      "file": "svelte/structure/project-layout.md"
+    },
+    "svelte/testing/component-tests": {
+      "description": "Vitest client (browser) and server projects, vitest-browser-svelte, runes in .svelte test files, Playwright.",
+      "file": "svelte/testing/component-tests.md"
+    },
+    "svelte/tooling/svelte-lint-and-check": {
+      "description": "eslint-plugin-svelte with type-checked typescript-eslint, svelte-check --fail-on-warnings, TS 6.x.",
+      "file": "svelte/tooling/svelte-lint-and-check.md"
+    },
+    "ui/feedback": {
+      "description": "User-triggered operations: loading, success, error, and retry states",
+      "file": "ui/feedback.md"
+    },
+    "vue/components/components": {
+      "description": "script setup SFCs, style-guide naming, typed props/emits, props destructure, defineModel, scoped styles.",
+      "file": "vue/components/components.md"
+    },
+    "vue/components/templates": {
+      "description": "Keyed v-for, no v-if with v-for, simple expressions, attribute order, no v-html with untrusted data.",
+      "file": "vue/components/templates.md"
+    },
+    "vue/performance/vue-performance": {
+      "description": "Lazy routes and async components, props and computed stability, v-once/v-memo, virtual lists, shallowRef.",
+      "file": "vue/performance/vue-performance.md"
+    },
+    "vue/reactivity/composables": {
+      "description": "use* naming, MaybeRefOrGetter inputs with toValue, return refs, cleanup, synchronous setup calls.",
+      "file": "vue/reactivity/composables.md"
+    },
+    "vue/reactivity/reactivity": {
+      "description": "ref by default, shallowRef for big data, computed over watchers, targeted watchers, cleanup, async states.",
+      "file": "vue/reactivity/reactivity.md"
+    },
+    "vue/routing/vue-router": {
+      "description": "One route style, lazy route components, named routes, validated params, return-value guards, typed meta.",
+      "file": "vue/routing/vue-router.md"
+    },
+    "vue/security/vue-security": {
+      "description": "Never use untrusted templates, v-html and URL/style injection rules from the Vue security guide.",
+      "file": "vue/security/vue-security.md"
+    },
+    "vue/state/pinia": {
+      "description": "When to use a store, setup stores returning all state, actions own changes, storeToRefs, test isolation.",
+      "file": "vue/state/pinia.md"
+    },
+    "vue/structure/project-layout": {
+      "description": "create-vue scaffold, src layout, feature folders as the app grows, one component per file, @/ alias.",
+      "file": "vue/structure/project-layout.md"
+    },
+    "vue/testing/component-tests": {
+      "description": "Vitest with Vue Test Utils or Testing Library, public-interface tests, real plugins, emitted events.",
+      "file": "vue/testing/component-tests.md"
+    },
+    "vue/tooling/vue-lint-and-types": {
+      "description": "eslint-plugin-vue flat/recommended, type-checked vue TS config, a11y plugin, vue-tsc --build on TS 6.x.",
+      "file": "vue/tooling/vue-lint-and-types.md"
+    },
+    "web/accessibility/accessibility": {
+      "description": "WCAG 2.2 AA, native elements before ARIA, keyboard and focus, contrast, forms, axe checks in E2E.",
+      "file": "web/accessibility/accessibility.md"
+    },
+    "web/api/http-client": {
+      "description": "One API layer, timeouts and AbortSignal, response.ok checks, runtime schema validation, safe retries.",
+      "file": "web/api/http-client.md"
+    },
+    "web/config/environment": {
+      "description": "Bundle is public, VITE_ prefix exposure, .env.example, typed and validated env, runtime config.",
+      "file": "web/config/environment.md"
+    },
+    "web/conventions/typescript": {
+      "description": "TypeScript 6.x strict settings, no any, validate external data, interfaces, unions over enums, no floating promises.",
+      "file": "web/conventions/typescript.md"
+    },
+    "web/performance/web-performance": {
+      "description": "Core Web Vitals targets, route code splitting, bundle budgets, images and fonts, long tasks.",
+      "file": "web/performance/web-performance.md"
+    },
+    "web/security/browser-security": {
+      "description": "Framework escaping, no raw HTML from untrusted data, strict CSP, HttpOnly cookies not localStorage, CSRF.",
+      "file": "web/security/browser-security.md"
+    },
+    "web/security/supply-chain": {
+      "description": "npm ci with lockfile, install-script approval, min-release-age, vetting, audits, trusted publishing.",
+      "file": "web/security/supply-chain.md"
+    },
+    "web/testing/e2e-tests": {
+      "description": "Playwright best practices, isolated contexts, user-facing locators, web-first assertions, CI settings.",
+      "file": "web/testing/e2e-tests.md"
+    },
+    "web/testing/unit-tests": {
+      "description": "Vitest unit and component tests, user-visible behaviour, isolation, network-boundary mocks, fake timers.",
+      "file": "web/testing/unit-tests.md"
+    },
+    "web/tooling/dependencies": {
+      "description": "Node LTS with engine-strict, one package manager, ESM, aligned framework versions, subpath imports.",
+      "file": "web/tooling/dependencies.md"
+    },
+    "web/tooling/lint-format-ci": {
+      "description": "ESLint 10 flat config, type-checked typescript-eslint, Prettier, required CI steps, zero warnings.",
+      "file": "web/tooling/lint-format-ci.md"
+    }
+  }
+}

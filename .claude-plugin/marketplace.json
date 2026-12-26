@@ -1,0 +1,14 @@
+{
+  "name": "lynxal-sdd",
+  "description": "Lynxal's spec-driven development plugin.",
+  "owner": {
+    "name": "Lynxal"
+  },
+  "plugins": [
+    {
+      "name": "spec-with-standards",
+      "source": ".",
+      "description": "Shape projects, tasks, and specs with a shared standards catalog."
+    }
+  ]
+}

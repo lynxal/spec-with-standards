@@ -1,0 +1,12 @@
+{
+  "name": "spec-with-standards",
+  "displayName": "Spec with Standards",
+  "version": "0.1.0",
+  "description": "Spec-driven development skills with a shared coding standards catalog.",
+  "author": {
+    "name": "Lynxal"
+  },
+  "repository": "https://github.com/lynxal/spec-with-standards",
+  "license": "MIT",
+  "skills": "./.claude/skills/"
+}
