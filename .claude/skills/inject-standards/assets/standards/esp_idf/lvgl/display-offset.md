@@ -1,23 +1,17 @@
 # Display Offset
 
-The ST7789 controller has 240×320 pixel memory, but the LBS147TC-IF15 panel is 172×320. Apply offsets in the flush callback:
+The ST7789 controller has 240×320 pixel memory, but the LBS147TC-IF15 panel shows only 172×320 of it. Tell the panel driver where the visible area starts:
 
 ```c
-// ST7789.h
-#define Offset_X 34
-#define Offset_Y 0
+#define LCD_X_OFFSET  34
+#define LCD_Y_OFFSET  0
+
+ESP_ERROR_CHECK(esp_lcd_panel_set_gap(panel_handle, LCD_X_OFFSET, LCD_Y_OFFSET));
 ```
 
-```c
-// LVGL_Driver.c - flush callback
-esp_lcd_panel_draw_bitmap(panel_handle,
-    offsetx1 + Offset_X, offsety1 + Offset_Y,
-    offsetx2 + Offset_X + 1, offsety2 + Offset_Y + 1,
-    color_map);
-```
-
-**Why Offset_X = 34:**
-- Panel is centered in ST7789's 240-pixel width: (240 - 172) / 2 = 34
-- Without offset, image appears shifted or clipped
+- The panel is centered in the controller's 240-pixel width: (240 - 172) / 2 = 34.
+- Without the offset, the image appears shifted or clipped.
+- Set the gap in one place only. Don't also add the offset in the flush callback.
+- Swap the two values when the display is rotated to landscape (see `lvgl/screen-rotation`).
 
 **Note:** These offsets are specific to the Waveshare ESP32-C6 1.47" LCD module.

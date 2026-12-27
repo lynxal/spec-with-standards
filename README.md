@@ -178,6 +178,8 @@ For a project using an earlier root-level layout, run `@plan-project Preview mov
 
 Inspired by [Agent OS](https://github.com/buildermethods/agent-os) by Builder Methods. The bundled catalog includes the Agent OS `default` profile, used under its [MIT license](.claude/skills/inject-standards/assets/standards/AGENT-OS-LICENSE.txt).
 
+Some ESP-IDF snippets are adapted from [LVGL](https://github.com/lvgl/lvgl) demos (MIT, Copyright (c) 2021 LVGL Kft) and [ESP-IDF](https://github.com/espressif/esp-idf) examples (CC0-1.0), or show settings from Espressif's ST7789 driver (Apache-2.0).
+
 ## License
 
 [MIT](LICENSE)
