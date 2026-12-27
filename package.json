@@ -1,6 +1,6 @@
 {
   "name": "@lynxal/spec-with-standards",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Spec-driven development skills and a shared standards catalog for OpenCode.",
   "license": "MIT",
   "type": "module",

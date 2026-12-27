@@ -12,6 +12,7 @@ description: Set up or update a project's definition, milestones, decisions, and
 4. Create `GLOSSARY.md` if absent. For terms agreed during planning, use the `glossary` skill to add or update only those entries.
 5. Create `DECISIONS.md` if absent using [the decision index template](assets/DECISIONS.md). Record material, agreed decisions and their rationale in separate files as described in [the project layout](references/layout.md). Keep open questions out of the index.
 6. Create `TASKS.md` if absent using [the task index template](assets/TASKS.md). Use `shape-task` for work the user requested or agreed to track. Follow [the project layout](references/layout.md) for the instructions block that points both agents to these documents.
-7. Check the resulting links and diff. If the same inputs are used again, leave the files unchanged. Report the files changed and any decisions still open.
+7. On first setup or a general planning run, if there is no knowledge base, offer once to set one up with the `knowledge` skill. Skip it if the user declines.
+8. Check the resulting links and diff. If the same inputs are used again, leave the files unchanged. Report the files changed and any decisions still open.
 
 In a read-only or plan session, present the proposed file changes and let the user approve them in a write-enabled session.

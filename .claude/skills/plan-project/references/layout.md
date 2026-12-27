@@ -14,6 +14,7 @@ For existing work, honor the current layout. A previous `spec-with-standards` ma
 - `DECISIONS.md` indexes agreed decisions. Add one Markdown link per decision. Keep the decision and its rationale in `decisions/<slug>.md` using [the decision template](../assets/decision.md). Read the index and check existing files before adding an entry. If an existing file is unindexed, link it instead of creating a duplicate. Write a new decision file before linking it, preserve unrelated entries, and leave an identical decision untouched. When a new decision replaces an old one, mark the old entry as superseded in the index and link to its file from the new decision.
 - `TASKS.md` is the task index and the only place that tracks status (`todo`, `in progress`, `blocked`, `done`). Create it from [the task index template](../assets/TASKS.md) if missing. Task details live in `tasks/<slug>.md`. The `shape-task` skill creates or updates tasks; preserve filenames and unrelated rows. Add a new row only after its target file exists; on a retry, link an already-created task rather than creating a second file.
 - Optional project standards selections live in `STANDARDS.md`. Project-only rules live in `standards/` with their own `catalog.json`, as described in [the catalog format](../../inject-standards/references/catalog.md#project-catalog). New features use `specs/<slug>/spec.md` and `plan.md` unless the project already keeps them elsewhere.
+- The optional knowledge base lives in `knowledge/`, with an `index.md` and one file per topic. The `knowledge` skill owns it and changes it only on the main branch. Finished specs and tasks hold notes for it, as described in [the knowledge format](../../knowledge/references/format.md#notes-from-finished-work). Without `knowledge/index.md`, skip these notes and reminders.
 
 ## Move an existing root-level layout
 
@@ -33,6 +34,7 @@ Use this block for the default layout. For a project that keeps its legacy layou
 - Check [DECISIONS.md](.spec-with-standards/DECISIONS.md) for prior decisions relevant to the work.
 - To resume work, read [TASKS.md](.spec-with-standards/TASKS.md), then open the relevant task file.
 - When `.spec-with-standards/STANDARDS.md` exists, read it to find the selected standards. For work from a spec, load the standards that spec names.
+- When `.spec-with-standards/knowledge/index.md` exists, read it and open only the topics relevant to the work. When you finish a spec or a task without one, add its `## Knowledge` note. On the main branch, if a spec or task has a pending note, offer once to run the `knowledge` skill's sync.
 <!-- spec-with-standards:end -->
 ```
 

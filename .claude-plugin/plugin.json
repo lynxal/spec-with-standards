@@ -1,7 +1,7 @@
 {
   "name": "spec-with-standards",
   "displayName": "Spec with Standards",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Spec-driven development skills with a shared coding standards catalog.",
   "author": {
     "name": "Lynxal"

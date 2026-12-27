@@ -6,7 +6,7 @@ Tasks, specs, milestones, and decisions are ordinary Markdown files you can revi
 
 ## Install in a project
 
-The plugin is enabled only in projects where you install it. Both versions ship the same six skills, templates, and standards catalog.
+The plugin is enabled only in projects where you install it. Both versions ship the same seven skills, templates, and standards catalog.
 
 ### OpenCode 2.6.1+
 
@@ -102,6 +102,23 @@ A project can keep its own rules next to the shared catalog. Put them in `.spec-
 
 `inject-standards` lists project rules with the shared ones, and specs record their IDs the same way. `STANDARDS.md` names both catalogs, and its resolved table has a `Source` column. `update-standards` reports changes to shared and project rules separately, so the shared rules keep receiving updates. Projects without a project catalog keep their existing `STANDARDS.md` format.
 
+### Keep a project knowledge base
+
+The knowledge base is optional. It holds how the project works now, lessons learned, and reference notes, in Markdown files that follow the [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md). Specs stay as the history of what was planned.
+
+```text
+@knowledge sync
+@knowledge add The exchange limits requests per API key, not per IP address.
+```
+
+`plan-project` offers to set it up in a new project. In an existing project, the first `sync` or `add` does, and `sync` can write a short overview from the current code.
+
+1. **When a feature is finished**, the agent adds a short `## Knowledge` note to its spec, or to the task if there is no spec.
+2. **After it is merged**, the agent sees the pending note on the main branch and offers to sync. You can also run `sync` yourself.
+3. **`sync` checks the notes against the code**, shows the proposed changes, and writes them after you approve.
+
+Only the main branch changes the knowledge base, so features built in parallel worktrees do not conflict over it. Everything runs in your local session. Run `@knowledge` alone to list the topics and pending notes.
+
 ## Migrate from Agent OS
 
 1. **Install the plugin** using the [project install instructions](#install-in-a-project).
@@ -152,6 +169,7 @@ This saves the catalog and selection in `.spec-with-standards/STANDARDS.md`. Run
 | [`inject-standards`](.claude/skills/inject-standards/SKILL.md) | Select profiles and individual standards, then load what applies to the work. |
 | [`update-standards`](.claude/skills/update-standards/SKILL.md) | Refresh the project's saved selection from its catalog. |
 | [`glossary`](.claude/skills/glossary/SKILL.md) | Add or update an agreed project term and its aliases. |
+| [`knowledge`](.claude/skills/knowledge/SKILL.md) | Set up the project knowledge base, sync notes from finished work, or add a fact. |
 
 ## Project files
 
@@ -168,6 +186,8 @@ This saves the catalog and selection in `.spec-with-standards/STANDARDS.md`. Run
   specs/<feature>/plan.md   # Implementation steps and linked tasks
   STANDARDS.md              # Optional saved catalog and standards selection
   standards/catalog.json    # Optional project-only standards (`project/` IDs)
+  knowledge/index.md        # Optional knowledge base index
+  knowledge/<topic>.md      # How one part of the project works now
 ```
 
 `plan-project` adds links to the project's existing agent instructions. The other skills create task and spec files as you need them.
